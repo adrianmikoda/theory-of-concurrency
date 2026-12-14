@@ -43,3 +43,7 @@ coverage.xml
 .vscode/
 *.swp
 *.swo
+
+node_modules/
+pam08.zip
+pam08/
