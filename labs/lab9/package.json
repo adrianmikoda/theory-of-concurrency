@@ -1,0 +1,10 @@
+{
+  "name": "lab9",
+  "description": "Teoria współbieżności - laboratorium 9 (Node.js)",
+  "author": "Adrian Mikoda",
+  "dependencies": {
+    "async": "3.2.x",
+    "walkdir": "0.4.x"
+  },
+  "engine": "node >= 14.15.x"
+}
